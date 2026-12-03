@@ -1,0 +1,22 @@
++---------------------------------------------------------+
+| GymFlow Recepció                              Ajuda (?) |
++---------------+-----------------------------------------+
+|               | FITXA DE SOCI                           |
+| Tauler        |                                         |
+|               | +--------+  Nom: Marc Vidal              |
+| Socis         | |  FOTO  |  Número de soci: 0254         |
+|               | |        |  Edat: 22 anys                |
+| Classes       | +--------+  Estat: Actiu                 |
+|               |                                         |
+| Control       | DADES DE CONTACTE                       |
+| d'accés       | Correu: marc@example.com                 |
+|               | Telèfon: 600 000 000                    |
+| Configuració  |                                         |
+|               | QUOTES                                  |
+|               | Quota mensual: 30 EUR                   |
+|               | Estat del pagament: Pagat               |
+|               |                                         |
+|               | [Editar dades]    [Donar de baixa]      |
+|               |                                         |
+|               | [Tornar a la llista de socis]           |
++---------------+-----------------------------------------+
